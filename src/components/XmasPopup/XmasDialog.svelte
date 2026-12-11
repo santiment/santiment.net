@@ -16,7 +16,8 @@
 
   const { Controller }: TDialogProps = $props()
 
-  const SUBSTACK_URL = 'https://substack.com/@santimentdata'
+  const SUBSTACK_URL =
+    'https://substack.com/@santimentdata?utm_source=santiment_net&utm_medium=popup&utm_campaign=xmas_2026'
 
   function onBeforeClose() {
     trackEvent('press', {
@@ -69,7 +70,7 @@
         size="lg"
         href={SUBSTACK_URL}
         target="_blank"
-        rel="noopener noreferrer"
+        rel="noopener"
         data-type="learn_more"
         data-source={SOURCE}
       >
