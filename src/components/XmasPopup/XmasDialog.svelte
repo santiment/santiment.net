@@ -19,8 +19,7 @@
 
   const { device } = useDeviceCtx()
 
-  const SUBSTACK_URL =
-    'https://substack.com/@santimentdata?utm_source=santiment_net&utm_medium=popup&utm_campaign=xmas_2026'
+  const SUBSTACK_URL = 'https://substack.com/@santimentdata'
 
   function onBeforeClose() {
     trackEvent('press', {
