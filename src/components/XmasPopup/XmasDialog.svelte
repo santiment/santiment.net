@@ -6,15 +6,18 @@
 
 <script lang="ts">
   import Button from 'san-webkit-next/ui/core/Button'
+  import Svg from 'san-webkit-next/ui/core/Svg'
   import Dialog, { dialogs$, type TDialogProps } from 'san-webkit-next/ui/core/Dialog'
+  import { useDeviceCtx } from 'san-webkit-next/ctx/device'
   import { trackEvent } from 'san-webkit-next/analytics'
 
-  import logoSvg from './logo.svg?raw'
   import treeDesktopSvg from './tree-desktop.svg?raw'
   import treeMobileSvg from './tree-mobile.svg?raw'
   import { saveXmasPopupClosed, SOURCE } from './storage'
 
   const { Controller }: TDialogProps = $props()
+
+  const { device } = useDeviceCtx()
 
   const SUBSTACK_URL =
     'https://substack.com/@santimentdata?utm_source=santiment_net&utm_medium=popup&utm_campaign=xmas_2026'
@@ -45,9 +48,13 @@
       {@html treeMobileSvg}
     </div>
 
-    <div class="relative md:[&>svg]:h-5 md:[&>svg]:w-auto" aria-hidden="true">
-      {@html logoSvg}
-    </div>
+    <Svg
+      illus
+      id="santiment"
+      w={device.$.isDesktop ? 145 : 104}
+      h={device.$.isDesktop ? 28 : 20}
+      class="relative [--black:var(--waterloo)]"
+    />
 
     <div class="relative flex flex-col items-start gap-10 md:items-center md:gap-8">
       <div class="flex flex-col gap-6">
@@ -80,9 +87,8 @@
 
     <Button
       icon="close"
-      variant="plain"
       size="md"
-      class="absolute top-6 right-6 fill-mystic-day md:top-2 md:right-2"
+      class="absolute top-6 right-6 fill-mystic-day [--active-ghost-button-bg:#24262F] md:top-2 md:right-2"
       aria-label="Close"
       onclick={() => Controller.close()}
     />
