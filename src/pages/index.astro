@@ -9,6 +9,7 @@ import Tweets from '../components/Tweets'
 import FinalCTA from '../components/FinalCTA'
 import Nav from '../components/Nav'
 import SEO from '../components/SEO.astro'
+import XmasPopup from '../components/XmasPopup'
 
 import desktopIllus from '../components/Hero/assets/illus-desktop.svg'
 import laptopIllus from '../components/Hero/assets/illus-laptop.svg'
@@ -47,6 +48,8 @@ import laptopIllus from '../components/Hero/assets/illus-laptop.svg'
     <Tweets />
     <FinalCTA />
   </main>
+
+  <XmasPopup client:idle />
 
   <Footer class="bg-athens [&>div]:max-w-[1140px]" client:visible />
 </Layout>
