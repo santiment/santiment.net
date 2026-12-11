@@ -11,8 +11,8 @@
   import { useDeviceCtx } from 'san-webkit-next/ctx/device'
   import { trackEvent } from 'san-webkit-next/analytics'
 
-  import treeDesktopSvg from './tree-desktop.svg?raw'
-  import treeMobileSvg from './tree-mobile.svg?raw'
+  import treeDesktopSvg from './tree-desktop.svg'
+  import treeMobileSvg from './tree-mobile.svg'
   import { saveXmasPopupClosed, SOURCE } from './storage'
 
   const { Controller }: TDialogProps = $props()
@@ -39,13 +39,13 @@
   <section
     class="relative flex size-full flex-col items-start gap-16 px-14 pt-12 md:items-center md:gap-8 md:px-5 md:pt-8 md:text-center"
   >
-    <div class="absolute -top-1.5 left-130 md:hidden" aria-hidden="true">
-      {@html treeDesktopSvg}
-    </div>
+    <img src={treeDesktopSvg.src} alt="" class="absolute -top-1.5 left-130 max-w-none md:hidden" />
 
-    <div class="absolute top-66 -left-20 hidden md:block" aria-hidden="true">
-      {@html treeMobileSvg}
-    </div>
+    <img
+      src={treeMobileSvg.src}
+      alt=""
+      class="absolute top-66 -left-20 hidden max-w-none md:block"
+    />
 
     <Svg
       illus
