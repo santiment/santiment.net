@@ -19,7 +19,8 @@
 
   const { device } = useDeviceCtx()
 
-  const SUBSTACK_URL = 'https://substack.com/@santimentdata'
+  const SUBSTACK_URL =
+    'https://santimentdata.substack.com/p/12-days-of-christmas-12-free-months?utm_source=sanbase&utm_medium=popup&utm_campaign=12xmas2026'
 
   function onBeforeClose() {
     trackEvent('press', {
