@@ -21,7 +21,7 @@
     "bits-ui": "^2.21.0",
     "esm-env": "^1.2.2",
     "rxjs": "^7.8.2",
-    "san-webkit-next": "github:santiment/san-webkit#lib-6e9d2e0df-171126",
+    "san-webkit-next": "github:santiment/san-webkit#lib-580c1bb6f-111226",
     "svelte": "^5.57.3"
   },
   "devDependencies": {
