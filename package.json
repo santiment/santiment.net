@@ -4,8 +4,8 @@
   "version": "0.0.1",
   "scripts": {
     "dev": "astro dev",
-    "dev:https": "astro dev --host -- --https",
-    "dev:https:force": "astro dev --host --force -- --https",
+    "dev:https": "astro dev --host --https",
+    "dev:https:force": "astro dev --host --force --https",
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro"
